@@ -55,7 +55,7 @@ def releases():
 
 
 def cell(title, lines):
-    body = "\n\n".join(lines) if lines else "Nothing yet."
+    body = "<br>\n".join(lines) if lines else "Nothing yet."
     return f'<td valign="top" width="50%">\n\n#### {title}\n\n{body}\n\n</td>'
 
 
@@ -69,12 +69,12 @@ def icon(name, title):
 
 
 prs = [
-    f'{icon("pr-" + verb.lower().replace("opened", "open"), verb)} <a href="{url}">{escape(t)}</a><br>'
+    f'{icon("pr-" + verb.lower().replace("opened", "open"), verb)} <a href="{url}">{escape(t)}</a> '
     f'<sub><code>{escape(short(repo))}</code> · {when(day)}</sub>'
     for verb, t, url, repo, day in pull_requests()
 ]
 rels = [
-    f'{icon("tag", "Release")} <a href="{url}"><b>{escape(short(repo))}</b> {escape(tag)}</a><br><sub>{when(day)}</sub>'
+    f'{icon("tag", "Release")} <a href="{url}"><b>{escape(short(repo))}</b> {escape(tag)}</a> <sub>· {when(day)}</sub>'
     for day, repo, tag, url in releases()
 ]
 section = f'<table><tr>\n{cell("Recent pull requests", prs)}\n{cell("Latest releases", rels)}\n</tr></table>'
