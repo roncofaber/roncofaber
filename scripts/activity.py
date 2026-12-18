@@ -55,7 +55,7 @@ def releases():
 
 
 def cell(title, lines):
-    body = "<br>\n".join(lines) if lines else "Nothing yet."
+    body = "\n\n".join(lines) if lines else "Nothing yet."
     return f'<td valign="top" width="50%">\n\n#### {title}\n\n{body}\n\n</td>'
 
 
