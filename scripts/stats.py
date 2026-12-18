@@ -28,7 +28,7 @@ def api(path, body=None):
         return json.load(r)
 
 
-QUERY = "{user(login:\"%s\"){contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions totalPullRequestReviewContributions contributionCalendar{totalContributions weeks{contributionDays{contributionLevel weekday}}}}}}"
+QUERY = "{user(login:\"%s\"){contributionsCollection{contributionCalendar{totalContributions}}}}"
 collection = api("/graphql", {"query": QUERY % USER})["data"]["user"]["contributionsCollection"]
 calendar = collection["contributionCalendar"]
 total = calendar["totalContributions"]
@@ -69,55 +69,3 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="176" viewB
 with open(OUT, "w") as f:
     f.write(svg)
 
-LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
-THEMES = {
-    "dark": ["#151b23", "#033a16", "#196c2e", "#2ea043", "#56d364"],
-    "light": ["#eff2f5", "#aceebb", "#4ac26b", "#2da44e", "#116329"],
-}
-weeks = calendar["weeks"]
-for theme, shades in THEMES.items():
-    cells = "".join(
-        f'<rect x="{w * 15}" y="{d["weekday"] * 15}" width="11" height="11" rx="2" fill="{shades[LEVELS.index(d["contributionLevel"])]}"/>'
-        for w, week in enumerate(weeks)
-        for d in week["contributionDays"]
-    )
-    width = len(weeks) * 15 - 4
-    with open(os.path.join(os.path.dirname(OUT), f"calendar-{theme}.svg"), "w") as f:
-        f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="101" viewBox="0 0 {width} 101" role="img" aria-label="Contribution calendar for the past year">{cells}</svg>\n')
-print(f"{total} contributions, {len(repos)} repos, languages: {', '.join(l for l, _ in top)}")
-
-AXES = [
-    ("Code review", "totalPullRequestReviewContributions", 0, -1),
-    ("Issues", "totalIssueContributions", 1, 0),
-    ("Pull requests", "totalPullRequestContributions", 0, 1),
-    ("Commits", "totalCommitContributions", -1, 0),
-]
-SPIDER = {"dark": ("#e6edf3", "#9198a1", "#3d444d", "#56d364"), "light": ("#1f2328", "#59636e", "#d1d9e0", "#2da44e")}
-counts = {key: collection[key] for _, key, _, _ in AXES}
-everything = sum(counts.values()) or 1
-CX, CY, R = 150, 112, 58
-for theme, (fg, muted, line, green) in SPIDER.items():
-    parts, points = [], []
-    for label, key, dx, dy in AXES:
-        share = counts[key] / everything
-        reach = R * max(share, 0.06)
-        points.append(f"{CX + dx * reach:.1f},{CY + dy * reach:.1f}")
-        parts.append(f'<line x1="{CX}" y1="{CY}" x2="{CX + dx * R}" y2="{CY + dy * R}" stroke="{line}" stroke-width="2"/>')
-        tx, ty = CX + dx * (R + 14), CY + dy * (R + 14)
-        anchor = "middle" if dx == 0 else "start" if dx > 0 else "end"
-        ty += -8 if dy < 0 else 16 if dy > 0 else 0
-        parts.append(
-            f'<text x="{tx}" y="{ty}" text-anchor="{anchor}" fill="{muted}">{label}</text>'
-            f'<text x="{tx}" y="{ty + 15}" text-anchor="{anchor}" fill="{fg}" font-weight="600">{round(100 * share)}%</text>'
-            if dy >= 0 or dx != 0 else
-            f'<text x="{tx}" y="{ty - 15}" text-anchor="{anchor}" fill="{fg}" font-weight="600">{round(100 * share)}%</text>'
-            f'<text x="{tx}" y="{ty}" text-anchor="{anchor}" fill="{muted}">{label}</text>'
-        )
-    poly = f'<polygon points="{" ".join(points)}" fill="{green}" fill-opacity="0.35" stroke="{green}" stroke-width="2" stroke-linejoin="round"/>'
-    with open(os.path.join(os.path.dirname(OUT), f"activity-{theme}.svg"), "w") as f:
-        f.write(
-            f'<svg xmlns="http://www.w3.org/2000/svg" width="300" height="224" viewBox="0 0 300 224" role="img" '
-            f'aria-label="Activity overview: {", ".join(f"{l} {round(100 * counts[k] / everything)}%" for l, k, _, _ in AXES)}">'
-            f'<style>text{{font:13px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif}}</style>'
-            f'{"".join(parts)}{poly}</svg>\n'
-        )

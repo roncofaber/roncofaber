@@ -16,27 +16,12 @@
 I build data infrastructure to carry data all the way from the experiment to its analysis, and the instrument software that feeds it. Before that I did a PhD in Computational Materials Science at ETH Zürich and Berkeley Lab, modeling electrochemical interfaces, and I still develop the simulation tools that came out of it.
 
 <br clear="right">
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg">
-    <img src="assets/calendar-light.svg" width="100%" alt="Contribution calendar for the past year">
-  </picture>
-</p>
 
 ### What I work on
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" align="right" width="300" alt="Activity overview: share of commits, pull requests, issues and code review">
-</picture>
 
 - **Data platform**: core developer of [Crucible](https://www.roncofaber.com/crucible/), the Molecular Foundry's open-source data platform, from its API to the [phone app](https://github.com/roncofaber/crucible-lens) and [Python client](https://github.com/MolecularFoundryCrucible/nano-crucible)
 - **Instruments**: ScopeFoundry plugins and open drivers such as [openst133](https://github.com/roncofaber/openst133)
 - **Simulation**: [mdinterface](https://github.com/roncofaber/mdinterface) for building MD interface systems, [pymbxas](https://github.com/roncofaber/pymbxas) for X-ray absorption spectra, [congrust](https://github.com/roncofaber/congrust) for structure alignment
-
-<br clear="right">
 
 ### Recently
 
