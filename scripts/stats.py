@@ -95,7 +95,7 @@ AXES = [
 SPIDER = {"dark": ("#e6edf3", "#9198a1", "#3d444d", "#56d364"), "light": ("#1f2328", "#59636e", "#d1d9e0", "#2da44e")}
 counts = {key: collection[key] for _, key, _, _ in AXES}
 everything = sum(counts.values()) or 1
-CX, CY, R = 170, 120, 70
+CX, CY, R = 150, 112, 58
 for theme, (fg, muted, line, green) in SPIDER.items():
     parts, points = [], []
     for label, key, dx, dy in AXES:
@@ -116,8 +116,8 @@ for theme, (fg, muted, line, green) in SPIDER.items():
     poly = f'<polygon points="{" ".join(points)}" fill="{green}" fill-opacity="0.35" stroke="{green}" stroke-width="2" stroke-linejoin="round"/>'
     with open(os.path.join(os.path.dirname(OUT), f"activity-{theme}.svg"), "w") as f:
         f.write(
-            f'<svg xmlns="http://www.w3.org/2000/svg" width="340" height="250" viewBox="0 0 340 250" role="img" '
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="300" height="224" viewBox="0 0 300 224" role="img" '
             f'aria-label="Activity overview: {", ".join(f"{l} {round(100 * counts[k] / everything)}%" for l, k, _, _ in AXES)}">'
-            f'<style>text{{font:12px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif}}</style>'
+            f'<style>text{{font:13px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif}}</style>'
             f'{"".join(parts)}{poly}</svg>\n'
         )
