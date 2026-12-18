@@ -31,17 +31,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/643">Keep a request&#x27;s own X-Request-ID as its request identifier</a><br><sub><code>crucible-api</code> · Dec 18</sub>
+
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/642">Filter projects and instruments by creation and modification time</a><br><sub><code>crucible-api</code> · Dec 18</sub>
+
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/127">Sort instruments by status and address access grants by their kind</a><br><sub><code>crucible-hub</code> · Dec 18</sub>
+
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/641">Type instrument status, instrument_id and access kinds in the contract</a><br><sub><code>crucible-api</code> · Dec 18</sub>
 
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/126">Organize documentation by audience</a><br><sub><code>crucible-hub</code> · Dec 18</sub>
 
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/125">Search filter values on the API</a><br><sub><code>crucible-hub</code> · Dec 18</sub>
-
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/640">Document the 4.4.2 filters, sorts and facets</a><br><sub><code>crucible-api</code> · Dec 18</sub>
-
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/124">Filter Projects by lead and role from API facets</a><br><sub><code>crucible-hub</code> · Dec 18</sub>
-
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/123">List Instruments filter values from API facets</a><br><sub><code>crucible-hub</code> · Dec 18</sub>
 
 </td>
 <td valign="top" width="50%">
