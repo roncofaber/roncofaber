@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.roncofaber.com">roncofaber.com</a> ·
-  <a href="https://scholar.google.com/citations?user=fZgNI9IAAAAJ">Scholar</a> ·
-  <a href="https://orcid.org/0000-0001-6402-3752">ORCID</a> ·
-  <a href="https://www.linkedin.com/in/fabriceroncoroni">LinkedIn</a>
+  <a href="https://www.roncofaber.com"><img src="assets/links/website.svg" height="32" alt="roncofaber.com"></a>
+  <a href="https://scholar.google.com/citations?user=fZgNI9IAAAAJ"><img src="assets/links/scholar.svg" height="32" alt="Google Scholar"></a>
+  <a href="https://orcid.org/0000-0001-6402-3752"><img src="assets/links/orcid.svg" height="32" alt="ORCID"></a>
+  <a href="https://www.linkedin.com/in/fabriceroncoroni"><img src="assets/links/linkedin.svg" height="32" alt="LinkedIn"></a>
 </p>
 
 ### About
@@ -46,34 +46,34 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-Merged [Organize documentation by audience](https://github.com/MolecularFoundryCrucible/crucible-hub/pull/126)<br><sub>crucible-hub · 2026-12-18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/641">Type instrument status, instrument_id and access kinds in the contract</a><br><sub><code>crucible-api</code> · Dec 18</sub>
 
-Opened [Type instrument status, instrument_id and access kinds in the contract](https://github.com/MolecularFoundryCrucible/crucible-api/pull/641)<br><sub>crucible-api · 2026-12-18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/126">Organize documentation by audience</a><br><sub><code>crucible-hub</code> · Dec 18</sub>
 
-Merged [Search filter values on the API](https://github.com/MolecularFoundryCrucible/crucible-hub/pull/125)<br><sub>crucible-hub · 2026-12-18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/125">Search filter values on the API</a><br><sub><code>crucible-hub</code> · Dec 18</sub>
 
-Merged [Document the 4.4.2 filters, sorts and facets](https://github.com/MolecularFoundryCrucible/crucible-api/pull/640)<br><sub>crucible-api · 2026-12-18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/640">Document the 4.4.2 filters, sorts and facets</a><br><sub><code>crucible-api</code> · Dec 18</sub>
 
-Merged [Filter Projects by lead and role from API facets](https://github.com/MolecularFoundryCrucible/crucible-hub/pull/124)<br><sub>crucible-hub · 2026-12-18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/124">Filter Projects by lead and role from API facets</a><br><sub><code>crucible-hub</code> · Dec 18</sub>
 
-Merged [List Instruments filter values from API facets](https://github.com/MolecularFoundryCrucible/crucible-hub/pull/123)<br><sub>crucible-hub · 2026-12-18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/123">List Instruments filter values from API facets</a><br><sub><code>crucible-hub</code> · Dec 18</sub>
 
 </td>
 <td valign="top" width="50%">
 
 #### Latest releases
 
-[pymbxas 0.8.1](https://github.com/roncofaber/pymbxas/releases/tag/0.8.1)<br><sub>2026-12-16</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/pymbxas/releases/tag/0.8.1"><b>pymbxas</b> 0.8.1</a><br><sub>Dec 16</sub>
 
-[nano-crucible v4.1.0](https://github.com/MolecularFoundryCrucible/nano-crucible/releases/tag/v4.1.0)<br><sub>2026-12-15</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/MolecularFoundryCrucible/nano-crucible/releases/tag/v4.1.0"><b>nano-crucible</b> v4.1.0</a><br><sub>Dec 15</sub>
 
-[jiggle.js v0.30.1](https://github.com/roncofaber/jiggle.js/releases/tag/v0.30.1)<br><sub>2026-12-08</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/jiggle.js/releases/tag/v0.30.1"><b>jiggle.js</b> v0.30.1</a><br><sub>Dec 8</sub>
 
-[mdinterface v2.1.0](https://github.com/roncofaber/mdinterface/releases/tag/v2.1.0)<br><sub>2026-12-01</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/mdinterface/releases/tag/v2.1.0"><b>mdinterface</b> v2.1.0</a><br><sub>Dec 1</sub>
 
-[openst133 v0.1.0](https://github.com/roncofaber/openst133/releases/tag/v0.1.0)<br><sub>2026-11-20</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/openst133/releases/tag/v0.1.0"><b>openst133</b> v0.1.0</a><br><sub>Nov 20</sub>
 
-[chemres v1.7.0](https://github.com/roncofaber/chemres/releases/tag/v1.7.0)<br><sub>2026-10-09</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/chemres/releases/tag/v1.7.0"><b>chemres</b> v1.7.0</a><br><sub>Oct 9</sub>
 
 </td>
 </tr></table>

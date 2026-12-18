@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="117" height="32" viewBox="0 0 117 32" role="img" aria-label="LinkedIn">
+<rect x="0.5" y="0.5" width="116" height="31" rx="16" fill="#010409" stroke="#3d444d"/>
+<g transform="translate(14 8)"><rect width="16" height="16" rx="3" fill="#0a66c2"/><text x="8" y="12.5" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" text-anchor="middle">in</text></g>
+<text x="40" y="20.5" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">LinkedIn</text>
+</svg>

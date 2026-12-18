@@ -4,6 +4,7 @@ import json
 import os
 import re
 import urllib.request
+from datetime import date
 from html import escape
 
 USER = os.environ.get("GH_USER", "roncofaber")
@@ -58,11 +59,24 @@ def cell(title, lines):
     return f'<td valign="top" width="50%">\n\n#### {title}\n\n{body}\n\n</td>'
 
 
+def when(day):
+    d = date.fromisoformat(day)
+    return f"{d:%b} {d.day}" if d.year == date.today().year else f"{d:%b} {d.day}, {d.year}"
+
+
+def icon(name, title):
+    return f'<img src="assets/icons/{name}.svg" width="16" height="16" align="top" alt="{title}" title="{title}">'
+
+
 prs = [
-    f'{verb} [{escape(t)}]({url})<br><sub>{escape(short(repo))} · {day}</sub>'
+    f'{icon("pr-" + verb.lower().replace("opened", "open"), verb)} <a href="{url}">{escape(t)}</a><br>'
+    f'<sub><code>{escape(short(repo))}</code> · {when(day)}</sub>'
     for verb, t, url, repo, day in pull_requests()
 ]
-rels = [f'[{escape(short(repo))} {escape(tag)}]({url})<br><sub>{day}</sub>' for day, repo, tag, url in releases()]
+rels = [
+    f'{icon("tag", "Release")} <a href="{url}"><b>{escape(short(repo))}</b> {escape(tag)}</a><br><sub>{when(day)}</sub>'
+    for day, repo, tag, url in releases()
+]
 section = f'<table><tr>\n{cell("Recent pull requests", prs)}\n{cell("Latest releases", rels)}\n</tr></table>'
 
 text = open(README).read()
