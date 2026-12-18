@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-open.svg" width="16" height="16" align="top" alt="Opened" title="Opened"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/644">Check username availability with the profile update rules</a> <sub><code>crucible-api</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/pymbxas/pull/21">Cite Michelitsch and Reuter for the XCH occupation constraint</a> <sub><code>pymbxas</code> · Dec 18</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/129">Send the Hub correlation ID to the API as X-Request-ID</a> <sub><code>crucible-hub</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/132">Pin the Crucible API v4.4.2 release contract</a> <sub><code>crucible-hub</code> · Dec 18</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/128">Filter projects and instruments by creation date</a> <sub><code>crucible-hub</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/648">Release 4.4.2</a> <sub><code>crucible-api</code> · Dec 18</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/643">Keep a request&#x27;s own X-Request-ID as its request identifier</a> <sub><code>crucible-api</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/131">Pin the API main contract with the catalog file size cap</a> <sub><code>crucible-hub</code> · Dec 18</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/642">Filter projects and instruments by creation and modification time</a> <sub><code>crucible-api</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/647">Cap catalog file sizes at 10 TiB</a> <sub><code>crucible-api</code> · Dec 18</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/127">Sort instruments by status and address access grants by their kind</a> <sub><code>crucible-hub</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/pymbxas/pull/20">Place the XCH electron in the lowest orbital and speed up ROKS convergence</a> <sub><code>pymbxas</code> · Dec 18</sub>
 
 </td>
 <td valign="top" width="50%">
