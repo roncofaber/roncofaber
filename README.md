@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-open.svg" width="16" height="16" align="top" alt="Opened" title="Opened"> <a href="https://github.com/MolecularFoundryCrucible/crucible-selfhost/pull/28">Run API 4.5.0 and Hub 1.10.4</a> <sub><code>crucible-selfhost</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/mdwatch/pull/49">Diagnose slowdowns against healthy rates and per fabric</a> <sub><code>mdwatch</code> · Dec 19</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/138">Pin the API contract to crucible-api v4.5.0</a> <sub><code>crucible-hub</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/662">Cap the length of sortable text fields and names</a> <sub><code>crucible-api</code> · Dec 19</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/654">Release 4.5.0</a> <sub><code>crucible-api</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/661">Escape line breaks in log messages and refuse a mismatched ingestion request id</a> <sub><code>crucible-api</code> · Dec 19</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/653">Say which sessions DELETE /account/sessions ends</a> <sub><code>crucible-api</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/mdwatch/pull/48">Add three more slowdown cases to the diagnosis design</a> <sub><code>mdwatch</code> · Dec 19</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/652">Check API keys against the database on every request</a> <sub><code>crucible-api</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/660">Deprecate naming users by email</a> <sub><code>crucible-api</code> · Dec 19</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/651">Remove the legacy Hub client settings</a> <sub><code>crucible-api</code> · Dec 18</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/659">Refuse JSON bodies nested more than 64 levels deep</a> <sub><code>crucible-api</code> · Dec 18</sub>
 
 </td>
 <td valign="top" width="50%">
