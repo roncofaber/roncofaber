@@ -33,6 +33,12 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/nano-lrc-skills/pull/43">Report BASE_CLOCK as a note, not a suspect</a> <sub><code>nano-lrc-skills</code> · Dec 20</sub>
+
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/mdwatch/pull/52">Accept per-partition values in the rate= tag</a> <sub><code>mdwatch</code> · Dec 20</sub>
+
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/mdwatch/pull/51">Attribute a SLOW to its nodes when the node check names suspects</a> <sub><code>mdwatch</code> · Dec 20</sub>
+
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/mdwatch/pull/50">Start a new attention item for each host or cluster episode</a> <sub><code>mdwatch</code> · Dec 20</sub>
 
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/nano-lrc-skills/pull/42">Flag nodes running at their CPU base clock</a> <sub><code>nano-lrc-skills</code> · Dec 20</sub>
