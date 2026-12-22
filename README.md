@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-open.svg" width="16" height="16" align="top" alt="Opened" title="Opened"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/664">Declare what each platform role allows in one catalog</a> <sub><code>crucible-api</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/146">Show lineage and relationship types clearly in resource graphs</a> <sub><code>crucible-hub</code> · Dec 22</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/141">Fix small state bugs in search, navigation, storage, and releases</a> <sub><code>crucible-hub</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundry/barcode-print-app/pull/1">Deploy as the barcode-print-app-runtime service account</a> <sub><code>barcode-print-app</code> · Dec 22</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/140">Keep edits, sessions, and retries correct when state changes underneath</a> <sub><code>crucible-hub</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/668">Drop unused access columns and lock records in one order</a> <sub><code>crucible-api</code> · Dec 22</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/139">Stop record edits and metadata from being lost or misplaced</a> <sub><code>crucible-hub</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/145">Fit table columns to their content on double-click</a> <sub><code>crucible-hub</code> · Dec 22</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/663">Require project admin to manage members and review join requests</a> <sub><code>crucible-api</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/144">Make resource graphs readable and keep previews in fullscreen</a> <sub><code>crucible-hub</code> · Dec 22</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/congrust/pull/1">Fix fits of collinear atoms and speed up candidate scoring</a> <sub><code>congrust</code> · Dec 21</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/143">Compact the columns after a resized one before the table scrolls</a> <sub><code>crucible-hub</code> · Dec 22</sub>
 
 </td>
 <td valign="top" width="50%">
