@@ -33,6 +33,10 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
+<img src="assets/icons/pr-open.svg" width="16" height="16" align="top" alt="Opened" title="Opened"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/664">Declare what each platform role allows in one catalog</a> <sub><code>crucible-api</code> · Dec 22</sub>
+
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/141">Fix small state bugs in search, navigation, storage, and releases</a> <sub><code>crucible-hub</code> · Dec 22</sub>
+
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/140">Keep edits, sessions, and retries correct when state changes underneath</a> <sub><code>crucible-hub</code> · Dec 22</sub>
 
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/139">Stop record edits and metadata from being lost or misplaced</a> <sub><code>crucible-hub</code> · Dec 22</sub>
@@ -40,10 +44,6 @@ I build data infrastructure to carry data all the way from the experiment to its
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/663">Require project admin to manage members and review join requests</a> <sub><code>crucible-api</code> · Dec 22</sub>
 
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/congrust/pull/1">Fix fits of collinear atoms and speed up candidate scoring</a> <sub><code>congrust</code> · Dec 21</sub>
-
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/pymbxas/pull/22">Converge XCH with a guarded second-order stage and store total energies</a> <sub><code>pymbxas</code> · Dec 21</sub>
-
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/nano-lrc-skills/pull/43">Report BASE_CLOCK as a note, not a suspect</a> <sub><code>nano-lrc-skills</code> · Dec 20</sub>
 
 </td>
 <td valign="top" width="50%">
