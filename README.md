@@ -33,34 +33,34 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-open.svg" width="16" height="16" align="top" alt="Opened" title="Opened"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/669">Inherit access to datasets and samples from their project</a> <sub><code>crucible-api</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/10">Bind the production proxy to the server itself</a> <sub><code>tellingtree</code> · Dec 23</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/146">Show lineage and relationship types clearly in resource graphs</a> <sub><code>crucible-hub</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/9">Stop account lockouts by others and keep invite tokens out of logs</a> <sub><code>tellingtree</code> · Dec 23</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundry/barcode-print-app/pull/1">Deploy as the barcode-print-app-runtime service account</a> <sub><code>barcode-print-app</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/8">Use one layout, card, button and empty-list style on every page</a> <sub><code>tellingtree</code> · Dec 23</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-api/pull/668">Drop unused access columns and lock records in one order</a> <sub><code>crucible-api</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/7">Fix phone layouts, dark graph and maps, and unnamed controls</a> <sub><code>tellingtree</code> · Dec 23</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/145">Fit table columns to their content on double-click</a> <sub><code>crucible-hub</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/6">Restore the Person labels in the people list and comparison</a> <sub><code>tellingtree</code> · Dec 23</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/MolecularFoundryCrucible/crucible-hub/pull/144">Make resource graphs readable and keep previews in fullscreen</a> <sub><code>crucible-hub</code> · Dec 22</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/5">Load pages on demand and list people without their long texts</a> <sub><code>tellingtree</code> · Dec 23</sub>
 
 </td>
 <td valign="top" width="50%">
 
 #### Latest releases
 
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/jiggle.js/releases/tag/v0.31.0"><b>jiggle.js</b> v0.31.0</a> <sub>· Dec 23</sub>
+
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/chemres/releases/tag/v1.8.0"><b>chemres</b> v1.8.0</a> <sub>· Dec 23</sub>
+
 <img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/pymbxas/releases/tag/0.8.1"><b>pymbxas</b> 0.8.1</a> <sub>· Dec 16</sub>
 
 <img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/MolecularFoundryCrucible/nano-crucible/releases/tag/v4.1.0"><b>nano-crucible</b> v4.1.0</a> <sub>· Dec 15</sub>
 
-<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/jiggle.js/releases/tag/v0.30.1"><b>jiggle.js</b> v0.30.1</a> <sub>· Dec 8</sub>
-
 <img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/mdinterface/releases/tag/v2.1.0"><b>mdinterface</b> v2.1.0</a> <sub>· Dec 1</sub>
 
 <img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/openst133/releases/tag/v0.1.0"><b>openst133</b> v0.1.0</a> <sub>· Nov 20</sub>
-
-<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/chemres/releases/tag/v1.7.0"><b>chemres</b> v1.7.0</a> <sub>· Oct 9</sub>
 
 </td>
 </tr></table>
