@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/10">Bind the production proxy to the server itself</a> <sub><code>tellingtree</code> · Dec 23</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/22">Prepare version 0.3.0</a> <sub><code>ore</code> · Dec 28</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/9">Stop account lockouts by others and keep invite tokens out of logs</a> <sub><code>tellingtree</code> · Dec 23</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/21">Count bodies in volumes, wait for a price, and tell who leaves</a> <sub><code>ore</code> · Dec 28</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/8">Use one layout, card, button and empty-list style on every page</a> <sub><code>tellingtree</code> · Dec 23</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/19">Run the tests on Windows too</a> <sub><code>ore</code> · Dec 28</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/7">Fix phone layouts, dark graph and maps, and unnamed controls</a> <sub><code>tellingtree</code> · Dec 23</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/20">Let abilities react to amounts that run out or fill up</a> <sub><code>ore</code> · Dec 28</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/6">Restore the Person labels in the people list and comparison</a> <sub><code>tellingtree</code> · Dec 23</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/18">Prepare version 0.2.1</a> <sub><code>ore</code> · Dec 28</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/roncofaber/tellingtree/pull/5">Load pages on demand and list people without their long texts</a> <sub><code>tellingtree</code> · Dec 23</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/17">Send riders to a point on a moving deck by its position</a> <sub><code>ore</code> · Dec 28</sub>
 
 </td>
 <td valign="top" width="50%">
