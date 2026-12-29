@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/22">Prepare version 0.3.0</a> <sub><code>ore</code> · Dec 28</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/32">Take several people in a trigger one after another and undo a failed region as a whole</a> <sub><code>ore</code> · Dec 29</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/21">Count bodies in volumes, wait for a price, and tell who leaves</a> <sub><code>ore</code> · Dec 28</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/31">Take along what sleeps on a platform and set down crates that lose their ground</a> <sub><code>ore</code> · Dec 29</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/19">Run the tests on Windows too</a> <sub><code>ore</code> · Dec 28</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/30">Strike from where one stands if that is near enough</a> <sub><code>ore</code> · Dec 29</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/20">Let abilities react to amounts that run out or fill up</a> <sub><code>ore</code> · Dec 28</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/29">Mend five faults of the Godot host</a> <sub><code>ore</code> · Dec 29</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/18">Prepare version 0.2.1</a> <sub><code>ore</code> · Dec 28</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/28">Mend three faults of skipped scenes and triggers</a> <sub><code>ore</code> · Dec 29</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/17">Send riders to a point on a moving deck by its position</a> <sub><code>ore</code> · Dec 28</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/27">Mend five faults of abilities, moods and amounts</a> <sub><code>ore</code> · Dec 29</sub>
 
 </td>
 <td valign="top" width="50%">
