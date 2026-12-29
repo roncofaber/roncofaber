@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/32">Take several people in a trigger one after another and undo a failed region as a whole</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/56">Let an item add harm and numbers to the blows struck with it</a> <sub><code>ore</code> · Dec 29</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/31">Take along what sleeps on a platform and set down crates that lose their ground</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/55">Mend saves of items without a rarity and tooltips of items never worn</a> <sub><code>ore</code> · Dec 29</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/30">Strike from where one stands if that is near enough</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/54">Let one swing of a weapon strike several times</a> <sub><code>ore</code> · Dec 29</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/29">Mend five faults of the Godot host</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/53">Let content say when somebody looks for the first time</a> <sub><code>ore</code> · Dec 29</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/28">Mend three faults of skipped scenes and triggers</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/52">Say what the blows of an ability would do</a> <sub><code>ore</code> · Dec 29</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/27">Mend five faults of abilities, moods and amounts</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/51">Add a share as mitigation, a critical factor of a strike and the beat of effects over time</a> <sub><code>ore</code> · Dec 29</sub>
 
 </td>
 <td valign="top" width="50%">
