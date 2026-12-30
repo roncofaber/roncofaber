@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/56">Let an item add harm and numbers to the blows struck with it</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/65">Judge only what reads the experience when no level is reached</a> <sub><code>ore</code> · Dec 30</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/55">Mend saves of items without a rarity and tooltips of items never worn</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/64">Share equal texts of formulas, roles and places of steps</a> <sub><code>ore</code> · Dec 30</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/54">Let one swing of a weapon strike several times</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/63">Keep the maxima of amounts until something they read changes</a> <sub><code>ore</code> · Dec 30</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/53">Let content say when somebody looks for the first time</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/62">Let swings depend on who strikes and bound the harm of weapons</a> <sub><code>ore</code> · Dec 30</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/52">Say what the blows of an ability would do</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/61">Load content on several threads</a> <sub><code>ore</code> · Dec 30</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/51">Add a share as mitigation, a critical factor of a strike and the beat of effects over time</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/60">Let the seconds of a command in a scene be a formula</a> <sub><code>ore</code> · Dec 29</sub>
 
 </td>
 <td valign="top" width="50%">
