@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/65">Judge only what reads the experience when no level is reached</a> <sub><code>ore</code> · Dec 30</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/86">Prepare version 0.5.2</a> <sub><code>ore</code> · Dec 30</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/64">Share equal texts of formulas, roles and places of steps</a> <sub><code>ore</code> · Dec 30</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/85">Let several hosts of worlds stand in one tree</a> <sub><code>ore</code> · Dec 30</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/63">Keep the maxima of amounts until something they read changes</a> <sub><code>ore</code> · Dec 30</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/84">Let each body say how its head turns</a> <sub><code>ore</code> · Dec 30</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/62">Let swings depend on who strikes and bound the harm of weapons</a> <sub><code>ore</code> · Dec 30</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/83">Say once what the core works out in several places</a> <sub><code>ore</code> · Dec 30</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/61">Load content on several threads</a> <sub><code>ore</code> · Dec 30</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/82">Say once what triggers, scenes and formulas repeat</a> <sub><code>ore</code> · Dec 30</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/60">Let the seconds of a command in a scene be a formula</a> <sub><code>ore</code> · Dec 29</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/81">Share what tests and scenes have in common</a> <sub><code>ore</code> · Dec 30</sub>
 
 </td>
 <td valign="top" width="50%">
