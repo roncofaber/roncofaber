@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/93">Compare what is in the world for a save without copies</a> <sub><code>ore</code> · Dec 31</sub>
+
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/92">Prepare version 0.5.3</a> <sub><code>ore</code> · Dec 31</sub>
+
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/91">Take a save at the cost of what has changed</a> <sub><code>ore</code> · Dec 31</sub>
+
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/90">Keep who set a trigger off when an hour strikes last</a> <sub><code>ore</code> · Dec 31</sub>
 
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/89">Give people a day of their own</a> <sub><code>ore</code> · Dec 31</sub>
 
 <img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/88">Give a world a clock with hours and days</a> <sub><code>ore</code> · Dec 31</sub>
-
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/87">Let a light follow the hour of the day</a> <sub><code>ore</code> · Dec 31</sub>
-
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/86">Prepare version 0.5.2</a> <sub><code>ore</code> · Dec 30</sub>
-
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/85">Let several hosts of worlds stand in one tree</a> <sub><code>ore</code> · Dec 30</sub>
 
 </td>
 <td valign="top" width="50%">
