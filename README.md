@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/93">Compare what is in the world for a save without copies</a> <sub><code>ore</code> · Dec 31, 2026</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/103">Join a floor to its landing for thin walkers where a deck with a rim is away</a> <sub><code>ore</code> · Jan 1</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/92">Prepare version 0.5.3</a> <sub><code>ore</code> · Dec 31, 2026</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/102">Let a closing gate close around a crate that closes the ground</a> <sub><code>ore</code> · Jan 1</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/91">Take a save at the cost of what has changed</a> <sub><code>ore</code> · Dec 31, 2026</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/101">Let shots of an ability begin at a place and draw whom they strike</a> <sub><code>ore</code> · Jan 1</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/90">Keep who set a trigger off when an hour strikes last</a> <sub><code>ore</code> · Dec 31, 2026</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/100">Keep the ground beside stops at one place open</a> <sub><code>ore</code> · Jan 1</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/89">Give people a day of their own</a> <sub><code>ore</code> · Dec 31, 2026</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/99">Say how long a mechanism takes from one position to another</a> <sub><code>ore</code> · Jan 1</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/88">Give a world a clock with hours and days</a> <sub><code>ore</code> · Dec 31, 2026</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/98">Let a step of a scene say that a long wait is meant</a> <sub><code>ore</code> · Jan 1</sub>
 
 </td>
 <td valign="top" width="50%">
