@@ -33,34 +33,34 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/93">Compare what is in the world for a save without copies</a> <sub><code>ore</code> · Dec 31</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/93">Compare what is in the world for a save without copies</a> <sub><code>ore</code> · Dec 31, 2026</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/92">Prepare version 0.5.3</a> <sub><code>ore</code> · Dec 31</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/92">Prepare version 0.5.3</a> <sub><code>ore</code> · Dec 31, 2026</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/91">Take a save at the cost of what has changed</a> <sub><code>ore</code> · Dec 31</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/91">Take a save at the cost of what has changed</a> <sub><code>ore</code> · Dec 31, 2026</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/90">Keep who set a trigger off when an hour strikes last</a> <sub><code>ore</code> · Dec 31</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/90">Keep who set a trigger off when an hour strikes last</a> <sub><code>ore</code> · Dec 31, 2026</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/89">Give people a day of their own</a> <sub><code>ore</code> · Dec 31</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/89">Give people a day of their own</a> <sub><code>ore</code> · Dec 31, 2026</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/88">Give a world a clock with hours and days</a> <sub><code>ore</code> · Dec 31</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/88">Give a world a clock with hours and days</a> <sub><code>ore</code> · Dec 31, 2026</sub>
 
 </td>
 <td valign="top" width="50%">
 
 #### Latest releases
 
-<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/jiggle.js/releases/tag/v0.31.0"><b>jiggle.js</b> v0.31.0</a> <sub>· Dec 23</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/jiggle.js/releases/tag/v0.31.0"><b>jiggle.js</b> v0.31.0</a> <sub>· Dec 23, 2026</sub>
 
-<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/chemres/releases/tag/v1.8.0"><b>chemres</b> v1.8.0</a> <sub>· Dec 23</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/chemres/releases/tag/v1.8.0"><b>chemres</b> v1.8.0</a> <sub>· Dec 23, 2026</sub>
 
-<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/pymbxas/releases/tag/0.8.1"><b>pymbxas</b> 0.8.1</a> <sub>· Dec 16</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/pymbxas/releases/tag/0.8.1"><b>pymbxas</b> 0.8.1</a> <sub>· Dec 16, 2026</sub>
 
-<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/MolecularFoundryCrucible/nano-crucible/releases/tag/v4.1.0"><b>nano-crucible</b> v4.1.0</a> <sub>· Dec 15</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/MolecularFoundryCrucible/nano-crucible/releases/tag/v4.1.0"><b>nano-crucible</b> v4.1.0</a> <sub>· Dec 15, 2026</sub>
 
-<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/mdinterface/releases/tag/v2.1.0"><b>mdinterface</b> v2.1.0</a> <sub>· Dec 1</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/mdinterface/releases/tag/v2.1.0"><b>mdinterface</b> v2.1.0</a> <sub>· Dec 1, 2026</sub>
 
-<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/openst133/releases/tag/v0.1.0"><b>openst133</b> v0.1.0</a> <sub>· Nov 20</sub>
+<img src="assets/icons/tag.svg" width="16" height="16" align="top" alt="Release" title="Release"> <a href="https://github.com/roncofaber/openst133/releases/tag/v0.1.0"><b>openst133</b> v0.1.0</a> <sub>· Nov 20, 2026</sub>
 
 </td>
 </tr></table>
