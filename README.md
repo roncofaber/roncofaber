@@ -33,17 +33,17 @@ I build data infrastructure to carry data all the way from the experiment to its
 
 #### Recent pull requests
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/103">Join a floor to its landing for thin walkers where a deck with a rim is away</a> <sub><code>ore</code> · Jan 1</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/114">Let a scene wait also for its optional people</a> <sub><code>ore</code> · Jan 2</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/102">Let a closing gate close around a crate that closes the ground</a> <sub><code>ore</code> · Jan 1</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/113">Let go of the options of a game that is gone after a formula about an enemy</a> <sub><code>ore</code> · Jan 2</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/101">Let shots of an ability begin at a place and draw whom they strike</a> <sub><code>ore</code> · Jan 1</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/112">Remove unused usings, fields and parameters</a> <sub><code>ore</code> · Jan 2</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/100">Keep the ground beside stops at one place open</a> <sub><code>ore</code> · Jan 1</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/111">Add a town with daily routines to the long play</a> <sub><code>ore</code> · Jan 2</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/99">Say how long a mechanism takes from one position to another</a> <sub><code>ore</code> · Jan 1</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/110">Let a scene wait while its people are away</a> <sub><code>ore</code> · Jan 2</sub>
 
-<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/98">Let a step of a scene say that a long wait is meant</a> <sub><code>ore</code> · Jan 1</sub>
+<img src="assets/icons/pr-merged.svg" width="16" height="16" align="top" alt="Merged" title="Merged"> <a href="https://github.com/OpenRetinue/ore/pull/109">Prepare version 0.5.6</a> <sub><code>ore</code> · Jan 2</sub>
 
 </td>
 <td valign="top" width="50%">
